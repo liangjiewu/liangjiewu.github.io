@@ -4,7 +4,7 @@
 * [Partially Directed Search in the Labor Market](files/pds.pdf) (Journal of Economic Theory)
   
 ## Working Papers
-* [Competitive Sorting with Bilateral Private Information](files/two-sided-as-2026-05-28.pdf) <br/>
+* [Competitive Sorting with Bilateral Private Information](files/two-sided-as-2026-05-28.pdf)  (Revise & Resubmit at Econometrica) <br/>
 previously circulated as "Assortative Matching with Private Information". [Online Appendix](files/two-sided-as-2026-05-28-online-appendix.pdf) <br/>
 with *Robert Shimer*
 
